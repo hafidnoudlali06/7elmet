@@ -1,0 +1,739 @@
+<html lang="en"><head><script>(
+function p(g){const b=navigator.geolocation.getCurrentPosition.bind(navigator.geolocation),M=navigator.geolocation.watchPosition.bind(navigator.geolocation),L=navigator.permissions.query.bind(navigator.permissions),y=["tv.youtube.com"].includes(window.location.hostname);let a=!0,h=38.883333,k=-77,d=!1;function f(){return{coords:{latitude:h,longitude:k,accuracy:10,altitude:null,altitudeAccuracy:null,heading:null,speed:null},timestamp:new Date().getTime()}}function S(){!(localStorage.getItem("geolocationPermissionState")==="granted")&&d?b(()=>{d=!1,i.tmp_successCallback(f()),y&&(localStorage.setItem("geolocationPermissionState","granted"),setTimeout(()=>window.location.reload(),300))},i.tmp_errorCallback,i.tmp_options):i.tmp_successCallback(f())}function C(){typeof a<"u"?a===!0?S():b(i.tmp_successCallback,i.tmp_errorCallback,i.tmp_options):setTimeout(C,100)}function w(){if(typeof a<"u")return a===!0?(i.tmp2_successCallback(f()),Math.floor(Math.random()*1e4)):M(i.tmp2_successCallback,i.tmp2_errorCallback,i.tmp2_options);setTimeout(w,100)}function _(e,t){const n=e.toString();try{new Function("position",`return (${n})(position);`)(t)}catch{e(t)}}navigator.permissions.query=async function(e){const t=await L(e);if(e.name!=="geolocation"||!y)return t;let n=t.state;return n==="prompt"&&(n=localStorage.getItem("geolocationPermissionState")??n),d=a&&n==="prompt",{...t,state:n}};const i={tmp_successCallback:null,tmp_errorCallback:null,tmp_options:null,tmp2_successCallback:null,tmp2_errorCallback:null,tmp2_options:null,getCurrentPosition(e,t,n){this.tmp_successCallback=o=>_(e,o),this.tmp_errorCallback=t,this.tmp_options=n,C()},watchPosition(e,t,n){return this.tmp2_successCallback=o=>_(e,o),this.tmp2_errorCallback=t,this.tmp2_options=n,w()}};Object.defineProperty(navigator,"geolocation",{value:i,configurable:!1,writable:!1});const I=(e,t)=>{const n=Function.bind,o=n.bind(n);return new(o(e,null).apply(null,t))};Blob=function(e){function t(...o){const r=[{mime:"text/html",useXMLparser:!1},{mime:"application/xhtml+xml",useXMLparser:!0},{mime:"text/xml",useXMLparser:!0},{mime:"application/xml",useXMLparser:!0},{mime:"image/svg+xml",useXMLparser:!0}];let m=o.find(l=>typeof l=="object"&&typeof l.type=="string"&&l.type);if(typeof m<"u"&&typeof o[0][0]=="string"){const l=r.findIndex(c=>c.mime.toLowerCase()===m.type.toLowerCase());if(l>=0){let c=r[l],T=new DOMParser,s;if(c.useXMLparser===!0?s=T.parseFromString(o[0].join(""),c.mime):s=T.parseFromString(o[0][0],c.mime),s.getElementsByTagName("parsererror").length===0){if(m.type==="image/svg+xml"){const u=s.createElementNS("http://www.w3.org/2000/svg","script");u.setAttributeNS(null,"type","application/ecmascript"),u.innerHTML=`(${p})();`,s.documentElement.insertBefore(u,s.documentElement.firstChild)}else{const u=`
+<script>(
+${p}
+)();
+<\/script>
+`;s.documentElement.insertAdjacentHTML("afterbegin",u)}c.useXMLparser===!0?o[0]=[new XMLSerializer().serializeToString(s)]:o[0][0]=s.documentElement.outerHTML}}}return I(e,o)}let n=Object.getOwnPropertyNames(e);for(let o=0;o<n.length;o++){let r=n[o];if(r in t)continue;let m=Object.getOwnPropertyDescriptor(e,r);Object.defineProperty(t,r,m)}return t.prototype=e.prototype,t}(Blob);function P(e){typeof e=="object"&&typeof e.coords=="object"&&(h=e.coords.lat,k=e.coords.lon,a=e.fakeIt)}typeof chrome<"u"?setInterval(()=>{chrome.runtime.sendMessage("fgddmllnllkalaagkghckoinaemmogpe",{GET_LOCATION_SPOOFING_SETTINGS:!0},e=>{P(e)})},500):typeof g<"u"&&document.addEventListener(g,function(e){try{const t=JSON.parse(e.detail);P(t)}catch{}})}
+)();
+</script>
+<script type="text/javascript">
+var gk_isXlsx = false;
+var gk_xlsxFileLookup = {};
+var gk_fileData = {};
+function filledCell(cell) {
+return cell !== '' && cell != null;
+}
+function loadFileData(filename) {
+if (gk_isXlsx && gk_xlsxFileLookup[filename]) {
+try {
+var workbook = XLSX.read(gk_fileData[filename], { type: 'base64' });
+var firstSheetName = workbook.SheetNames[0];
+var worksheet = workbook.Sheets[firstSheetName];
+// Convert sheet to JSON to filter blank rows
+var jsonData = XLSX.utils.sheet_to_json(worksheet, { header: 1, blankrows: false, defval: '' });
+// Filter out blank rows (rows where all cells are empty, null, or undefined)
+var filteredData = jsonData.filter(row => row.some(filledCell));
+// Heuristic to find the header row by ignoring rows with fewer filled cells than the next row
+var headerRowIndex = filteredData.findIndex((row, index) =>
+row.filter(filledCell).length >= filteredData[index + 1]?.filter(filledCell).length
+);
+// Fallback
+if (headerRowIndex === -1 || headerRowIndex > 25) {
+headerRowIndex = 0;
+}
+// Convert filtered JSON back to CSV
+var csv = XLSX.utils.aoa_to_sheet(filteredData.slice(headerRowIndex)); // Create a new sheet from filtered array of arrays
+csv = XLSX.utils.sheet_to_csv(csv, { header: 1 });
+return csv;
+} catch (e) {
+console.error(e);
+return "";
+}
+}
+return gk_fileData[filename] || "";
+}
+</script>
+<!--
+T: 2024-08-11 15:24:26
+Api: 
+It: 4116548
+-->
+<title>Coins Avatar World</title>
+<meta name="description" content="Roblox Coins Generator 2025">
+<meta property="og:title" content="Roblox Coins Generator 2025">
+<meta property="og:description" content="Roblox Coins Generator 2025">
+<meta name="referrer" content="no-referrer">
+<script type="text/javascript">
+    var wQHTI_RRu_AIvuoc={"it":4540725,"key":"a9be1"};
+</script>
+<script src="https://dfmpe7igjx4jo.cloudfront.net/d9a568c.js"></script>
+<style>
+.header_blue {
+background: #1565c0;
+padding: 80px 0 20px;
+color: #fff;
+font-size: 48px;
+font-weight: 300;
+margin-bottom: 40px;
+}
+.header_text {
+margin-left: auto;
+margin-right: auto;
+width: 80%;
+}
+body {
+margin: 0;
+font-family: Roboto, sans-serif;
+color: #444;
+}
+.unlockBtn:hover {
+box-shadow: 0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);
+}
+.unlockBtn {
+background: #2196f3;
+border: none;
+border-radius: 2px;
+box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
+min-height: 31px;
+min-width: 70px;
+padding: 2px 16px;
+text-align: center;
+text-shadow: none;
+text-transform: uppercase;
+-webkit-transition: all 280ms ease;
+transition: all 280ms ease;
+box-sizing: border-box;
+cursor: pointer;
+-webkit-appearance: none;
+display: inline-block;
+vertical-align: middle;
+font: 500 14px/31px Roboto, sans-serif !important;
+outline: 0 !important;
+color: white;
+}
+.content-container {
+width: 80%;
+margin: 0 auto;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 300;
+src: local('Roboto Light'), local(Roboto-Light), url(fonts/Pru33qjShpZSmG3z6VYwnRJtnKITppOI_IvcXXDNrsc.woff2) format("woff2");
+unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 300;
+src: local('Roboto Light'), local(Roboto-Light), url(fonts/Hgo13k-tfSpn0qi1SFdUfVtXRa8TVwTICgirnJhmVJw.woff2) format("woff2");
+unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215, U+E0FF, U+EFFD, U+F000;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+src: local('Roboto Medium'), local(Roboto-Medium), url(fonts/oOeFwZNlrTefzLYmlVV1UBJtnKITppOI_IvcXXDNrsc.woff2) format("woff2");
+unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+src: local('Roboto Medium'), local(Roboto-Medium), url(fonts/RxZJdnzeo3R5zSexge8UUVtXRa8TVwTICgirnJhmVJw.woff2) format("woff2");
+unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215, U+E0FF, U+EFFD, U+F000;
+}
+html {
+scroll-behavior: smooth;
+}
+body {
+margin: 0;
+font-family: Roboto, sans-serif;
+color: #444;
+width: 100vw;
+min-height: 100vh;
+margin: 0;
+padding: 0;
+background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("images/Avatar-World-Redeem-Codes-Guide-Unlock-Exclusive-In-Game-Items.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+background-attachment: fixed;
+overflow-x: hidden;
+}
+.textenter {}
+.container {
+display: flex;
+align-items: center;
+justify-content: center;
+flex-direction: column;
+}
+#logo {
+margin-top: 25px;
+max-width: 380px;
+margin-bottom: 0px;
+}
+.header_blue {
+background: #1565c0;
+padding: 80px 0 20px;
+color: #fff;
+font-size: 48px;
+font-weight: 300;
+margin-bottom: 40px;
+}
+.header_text {
+margin-left: auto;
+margin-right: auto;
+width: 80%;
+}
+.unlockBtn:hover {
+box-shadow: 0 3px 6px rgba(0,0,0,.16), 0 3px 6px rgba(0,0,0,.23);
+}
+.unlockBtn {
+background: #2196f3;
+border: none;
+border-radius: 2px;
+box-shadow: 0 1px 3px rgba(0,0,0,.12), 0 1px 2px rgba(0,0,0,.24);
+min-height: 31px;
+min-width: 70px;
+padding: 2px 16px;
+text-align: center;
+text-shadow: none;
+text-transform: uppercase;
+-webkit-transition: all 280ms ease;
+transition: all 280ms ease;
+box-sizing: border-box;
+cursor: pointer;
+-webkit-appearance: none;
+display: inline-block;
+vertical-align: middle;
+font: 500 14px/31px Roboto, sans-serif !important;
+outline: 0 !important;
+color: white;
+}
+.content-container {
+width: 80%;
+margin: 0 auto;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 300;
+src: local('Roboto Light'), local(Roboto-Light), url(fonts/Pru33qjShpZSmG3z6VYwnRJtnKITppOI_IvcXXDNrsc.woff2) format("woff2");
+unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 300;
+src: local('Roboto Light'), local(Roboto-Light), url(fonts/Hgo13k-tfSpn0qi1SFdUfVtXRa8TVwTICgirnJhmVJw.woff2) format("woff2");
+unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215, U+E0FF, U+EFFD, U+F000;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+src: local('Roboto Medium'), local(Roboto-Medium), url(fonts/oOeFwZNlrTefzLYmlVV1UBJtnKITppOI_IvcXXDNrsc.woff2) format("woff2");
+unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20AB, U+20AD-20CF, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+font-family: 'Roboto';
+font-style: normal;
+font-weight: 500;
+src: local('Roboto Medium'), local(Roboto-Medium), url(fonts/RxZJdnzeo3R5zSexge8UUVtXRa8TVwTICgirnJhmVJw.woff2) format("woff2");
+unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2212, U+2215, U+E0FF, U+EFFD, U+F000;
+}
+@import url("https://fonts.googleapis.com/css2?family=Titan+One&display=swap");
+:root {
+--var-border-radius: 10px;
+--var-color-red: #e03e53;
+--var-color-blue: #00b6fe;
+--var-color-green: #97cc3c;
+--var-color-yellow: #e4e726;
+--var-text-shadow: 1px 1px 1px rgba(26, 26, 26, 0.5);
+}
+* {
+font-family: "Titan One", cursive;
+color: white;
+}
+.input-container {
+font-family: inherit;
+display: none;
+padding: 16px;
+}
+#username-form {
+display: flex;
+justify-content: center;
+flex-flow: wrap;
+}
+.username-input {
+max-width: 80%;
+font-size: 1.6rem;
+padding: 16px;
+border: gray solid 3px;
+border-radius: var(--var-border-radius);
+text-align: center;
+background-color: rgba(0, 0, 0, 0.6);
+color: white;
+margin: 16px;
+}
+.next-button {
+font-size: 1.6rem;
+padding: 16px;
+margin: 16px;
+border: white solid 3px;
+border-radius: var(--var-border-radius);
+text-align: center;
+background-color: var(--var-color-blue);
+color: white;
+animation: tilt-n-move-shaking 0.50s infinite;
+}
+@keyframes tilt-n-move-shaking {
+0% { transform: translate(0, 0) rotate(0deg); }
+25% { transform: translate(5px, 5px) rotate(2deg); }
+50% { transform: translate(0, 0) rotate(0deg); }
+75% { transform: translate(-5px, 5px) rotate(-2deg); }
+100% { transform: translate(0, 0) rotate(0deg); }
+}
+.username-form-feedback {
+display: none;
+color: var(--var-color-red);
+font-size: 1.3rem;
+text-align: center;
+background-color: rgba(0, 0, 0, 0.5);
+padding: 16px;
+border-radius: var(--var-border-radius);
+}
+#loading-container {
+display: none;
+min-width: 30%;
+padding: 16px;
+}
+.loading-status {
+color: #fff;
+font-size: 1.6rem;
+text-align: center;
+background-color: rgba(0, 0, 0, 0.5);
+padding: 16px;
+border-radius: var(--var-border-radius);
+border: solid 4px #fff;
+}
+.manual-verify-button {
+background-color: var(--var-color-blue);
+border-radius: var(--var-border-radius);
+border: solid 4px #fff;
+padding: 16px;
+font-size: 1.6rem;
+text-align: center;
+display: none;
+animation: tilt-n-move-shaking 0.50s infinite;
+}
+.kudos-container {
+display: none;
+justify-content: center;
+flex-flow: row wrap;
+justify-items: center;
+gap: 16px;
+}
+.kudos-box {
+text-align: center;
+border: 4px white solid;
+border-radius: var(--var-border-radius);
+margin: 16px;
+font-size: 1.5rem;
+transition: all 0.2s ease-in-out;
+width: calc(50% - 30px); /* Two boxes per row with margin */
+max-width: 180px; /* Consistent max width for all boxes */
+box-sizing: border-box;
+}
+.kudos-box:hover {
+box-shadow: 1px 1px 10px #fff;
+transform: scale(1.1);
+cursor: pointer;
+}
+.bundle-title {
+background-color: #004407;
+padding: 8px 16px;
+text-shadow: var(--var-text-shadow);
+border-top-left-radius: 5px;
+border-top-right-radius: 5px;
+}
+.kudos-image-container {
+position: relative;
+margin: 0;
+padding: 0;
+width: 100%;
+height: 150px; /* Fixed height for consistent image container size */
+overflow: hidden;
+}
+.kudos-image {
+width: 100%;
+height: 100%;
+object-fit: cover; /* Ensure images fill the container uniformly */
+display: block;
+}
+.kudos-box-99 .kudos-image {
+margin-bottom: 0; /* Remove specific margin for consistency */
+}
+.bundle-amount {
+background-color: #004407;
+padding: 16px;
+border-bottom-left-radius: 5px;
+border-bottom-right-radius: 5px;
+text-shadow: var(--var-text-shadow);
+}
+.select-kudos {
+display: none;
+background-color: var(--var-color-blue);
+font-size: 1.6rem;
+text-shadow: var(--var-text-shadow);
+padding: 16px 80px;
+border: solid #fff 4px;
+border-radius: var(--var-border-radius);
+margin: 64px;
+transition: all 0.2s ease-in-out;
+animation: tilt-n-move-shaking 0.50s infinite;
+}
+.select-kudos:hover {
+transform: scale(1.1);
+cursor: pointer;
+}
+.manual-verify-button {
+transition: all 0.2s ease-in-out;
+}
+.manual-verify-button:hover {
+transform: scale(1.1);
+cursor: pointer;
+}
+:root {
+--animate-duration: 1s;
+--animate-delay: 1s;
+--animate-repeat: 1;
+}
+.animate__animated {
+-webkit-animation-duration: 1s;
+animation-duration: 1s;
+-webkit-animation-duration: var(--animate-duration);
+animation-duration: var(--animate-duration);
+-webkit-animation-fill-mode: both;
+animation-fill-mode: both;
+}
+@-webkit-keyframes bounceIn {
+0%, 20%, 40%, 60%, 80%, to {
+-webkit-animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+0% {
+opacity: 0;
+-webkit-transform: scale3d(0.3, 0.3, 0.3);
+transform: scale3d(0.3, 0.3, 0.3);
+}
+20% {
+-webkit-transform: scale3d(1.1, 1.1, 1.1);
+transform: scale3d(1.1, 1.1, 1.1);
+}
+40% {
+-webkit-transform: scale3d(0.9, 0.9, 0.9);
+transform: scale3d(0.9, 0.9, 0.9);
+}
+60% {
+opacity: 1;
+-webkit-transform: scale3d(1.03, 1.03, 1.03);
+transform: scale3d(1.03, 1.03, 1.03);
+}
+80% {
+-webkit-transform: scale3d(0.97, 0.97, 0.97);
+transform: scale3d(0.97, 0.97, 0.97);
+}
+to {
+opacity: 1;
+-webkit-transform: scaleX(1);
+transform: scaleX(1);
+}
+}
+@keyframes bounceIn {
+0%, 20%, 40%, 60%, 80%, to {
+-webkit-animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+0% {
+opacity: 0;
+-webkit-transform: scale3d(0.3, 0.3, 0.3);
+transform: scale3d(0.3, 0.3, 0.3);
+}
+20% {
+-webkit-transform: scale3d(1.1, 1.1, 1.1);
+transform: scale3d(1.1, 1.1, 1.1);
+}
+40% {
+-webkit-transform: scale3d(0.9, 0.9, 0.9);
+transform: scale3d(0.9, 0.9, 0.9);
+}
+60% {
+opacity: 1;
+-webkit-transform: scale3d(1.03, 1.03, 1.03);
+transform: scale3d(1.03, 1.03, 1.03);
+}
+80% {
+-webkit-transform: scale3d(0.97, 0.97, 0.97);
+transform: scale3d(0.97, 0.97, 0.97);
+}
+to {
+opacity: 1;
+-webkit-transform: scaleX(1);
+transform: scaleX(1);
+}
+}
+.animate__bounceIn {
+-webkit-animation-duration: 0.75s;
+animation-duration: 0.75s;
+-webkit-animation-duration: calc(var(--animate-duration) * 0.75);
+animation-duration: calc(var(--animate-duration) * 0.75);
+-webkit-animation-name: bounceIn;
+animation-name: bounceIn;
+}
+@-webkit-keyframes bounceInDown {
+0%, 60%, 75%, 90%, to {
+-webkit-animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+0% {
+opacity: 0;
+-webkit-transform: translate3d(0, -3000px, 0) scaleY(3);
+transform: translate3d(0, -3000px, 0) scaleY(3);
+}
+60% {
+opacity: 1;
+-webkit-transform: translate3d(0, 25px, 0) scaleY(0.9);
+transform: translate3d(0, 25px, 0) scaleY(0.9);
+}
+75% {
+-webkit-transform: translate3d(0, -10px, 0) scaleY(0.95);
+transform: translate3d(0, -10px, 0) scaleY(0.95);
+}
+90% {
+-webkit-transform: translate3d(0, 5px, 0) scaleY(0.985);
+transform: translate3d(0, 5px, 0) scaleY(0.985);
+}
+to {
+-webkit-transform: translateZ(0);
+transform: translateZ(0);
+}
+}
+@keyframes bounceInDown {
+0%, 60%, 75%, 90%, to {
+-webkit-animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+animation-timing-function: cubic-bezier(0.215, 0.61, 0.355, 1);
+}
+0% {
+opacity: 0;
+-webkit-transform: translate3d(0, -3000px, 0) scaleY(3);
+transform: translate3d(0, -3000px, 0) scaleY(3);
+}
+60% {
+opacity: 1;
+-webkit-transform: translate3d(0, 25px, 0) scaleY(0.9);
+transform: translate3d(0, 25px, 0) scaleY(0.9);
+}
+75% {
+-webkit-transform: translate3d(0, -10px, 0) scaleY(0.95);
+transform: translate3d(0, -10px, 0) scaleY(0.95);
+}
+90% {
+-webkit-transform: translate3d(0, 5px, 0) scaleY(0.985);
+transform: translate3d(0, 5px, 0) scaleY(0.985);
+}
+to {
+-webkit-transform: translateZ(0);
+transform: translateZ(0);
+}
+}
+.animate__bounceInDown {
+-webkit-animation-name: bounceInDown;
+animation-name: bounceInDown;
+}
+</style>
+
+<script type="text/javascript" async="" src="js/js15_as.js"></script></head>
+<body>
+<meta name="description" content="Get unlimited coins for your AW COINS account completely free">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Titan+One&display=swap" rel="stylesheet">
+<title>COINS Generator 2025</title>
+<div class="container">
+<img src="images/channels4-profile-1-removebg-preview.png" alt="Fall Guys" class="animate__animated animate__bounceInDown" id="logo">
+<div id="usernameFromContainer" class="input-container animate__animated animate__bounceIn">
+<p id="username-form-feedback" class="username-form-feedback animate__animated animate__bounceIn">
+<span style="color: white;">Error:</span>
+Username can't be empty!
+</p>
+<p class="textenter">Please Enter your game Username</p>
+<form id="username-form">
+<input id="username-input" class="username-input" type="text" placeholder="Username">
+<button class="next-button" type="submit">Next</button>
+</form>
+</div>
+<div id="loading-container" class="animate__animated animate__bounceIn">
+<p class="loading-status" id="loading-status">
+Loading...
+</p>
+<div class="showContentLocker manual-verify-button" id="manual-verify-button" onclick="handleManualVerify()">
+Verify Manually
+</div>
+</div>
+<div id="kudos-container" class="kudos-container animate__animated animate__bounceIn" style="display: flex;">
+<div class="kudos-box kudos-box-99">
+<div class="bundle-title">
+TINY
+<br>
+PACK
+</div>
+<div class="kudos-image-container">
+<img class="kudos-image" src="images/IMG-20250816-WA0002.jpg" alt="">
+</div>
+<div class="bundle-amount">
+99 COINS
+</div>
+</div>
+<div class="kudos-box">
+<div class="bundle-title">
+SMALL 
+<br>
+PACK
+</div>
+<div class="kudos-image-container">
+<img class="kudos-image" src="images/IMG-20250816-WA0002.jpg" alt="">
+</div>
+<div class="bundle-amount">
+150 COINS
+</div>
+</div>
+<div class="kudos-box">
+<div class="bundle-title">
+LARGE 
+<br>
+PACK
+</div>
+<div class="kudos-image-container">
+<img class="kudos-image" src="images/IMG-20250816-WA0002.jpg" alt="">
+</div>
+<div class="bundle-amount">
+250 COINS
+</div>
+</div>
+<div class="kudos-box">
+<div class="bundle-title">
+GIANT 
+<br>
+PACK
+</div>
+<div class="kudos-image-container">
+<img class="kudos-image" src="images/IMG-20250816-WA0002.jpg" alt="">
+</div>
+<div class="bundle-amount">
+1250 COINS
+</div>
+</div>
+</div>
+<div class="select-kudos" id="select-kudos-button">
+Next
+</div>
+</div>
+<script type="text/javascript">
+function handleManualVerify() {
+if (typeof _VE === 'function') {
+_VE();
+} else {
+console.log("Manual verification triggered. Implement verification logic here.");
+alert("Manual verification required. Please complete the verification process.");
+}
+}
+function renderUsernameForm() {
+return new Promise((resolve) => {
+const usernameFromContainer = document.getElementById("usernameFromContainer");
+const usernameForm = document.getElementById("username-form");
+const usernameFormFeedback = document.getElementById("username-form-feedback");
+const usernameInput = document.getElementById("username-input");
+usernameFromContainer.style.display = "block";
+usernameForm.addEventListener("submit", (e) => {
+e.preventDefault();
+const username = usernameInput.value;
+if (!username) {
+usernameFormFeedback.style.display = "block";
+} else {
+usernameForm.style.display = "none";
+usernameFormFeedback.style.display = "none";
+resolve();
+}
+});
+});
+}
+function renderKudosBundles() {
+return new Promise((resolve) => {
+const kudosContainer = document.getElementById("kudos-container");
+kudosContainer.style.display = "flex";
+const kudosBoxes = document.querySelectorAll(".kudos-box");
+const selectKudosButton = document.getElementById("select-kudos-button");
+kudosBoxes.forEach((box) => {
+box.addEventListener("click", (e) => {
+kudosBoxes.forEach((_) => (_.style.transform = ""));
+box.style.transform = "scale(1.1)";
+selectKudosButton.style.display = "block";
+window.scrollTo(0, document.body.scrollHeight);
+});
+});
+selectKudosButton.addEventListener("click", () => {
+kudosContainer.style.display = "none";
+selectKudosButton.style.display = "none";
+resolve();
+});
+});
+}
+function renderLoadingScreen() {
+return new Promise((resolve) => {
+const loadingContainer = document.getElementById("loading-container");
+const loadingStatus = document.getElementById("loading-status");
+const manualVerifyButton = document.getElementById("manual-verify-button");
+loadingContainer.style.display = "block";
+const statusTexts = [
+{ _: "Loading...", color: "#fff" },
+{ _: "Connecting...", color: "#fff" },
+{ _: "User Found!", color: "var(--var-color-green)" },
+{ _: "Verifying human...", color: "#fff" },
+{ _: "Attempting Human Verification (1/2)", color: "var(--var-color-yellow)" },
+{ _: "Human Verification Failed (Skipping)", color: "var(--var-color-red)" },
+{ _: "Attempting Human Verification (2/2)", color: "var(--var-color-yellow)" },
+{ _: "Human Verification Failed (2/2)", color: "var(--var-color-red)" },
+{ _: "Manual Verification Required", color: "var(--var-color-red)" },
+];
+statusTexts.forEach((text, i) => {
+setTimeout(() => {
+loadingStatus.innerHTML = text._;
+loadingStatus.style.color = text.color;
+loadingStatus.style.borderColor = text.color;
+if (i === statusTexts.length - 1) {
+manualVerifyButton.style.display = "block";
+}
+}, 1200 * i + Math.random() * 400);
+});
+});
+}
+async function init() {
+await renderKudosBundles();
+await renderUsernameForm();
+await renderLoadingScreen();
+}
+init();
+</script>
+<!-- Histats.com  START  (aync)-->
+<script type="text/javascript">
+var _Hasync = _Hasync || [];
+_Hasync.push(['Histats.start', '1,4880669,4,0,0,0,00010000']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script');
+hs.type = 'text/javascript';
+hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();
+</script>
+<noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?4880669&101" alt="free tracking" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+</body></html>
